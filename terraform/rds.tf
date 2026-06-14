@@ -1,5 +1,5 @@
 resource "aws_db_subnet_group" "main" {
-  name       = "${local.name}-subnet-group"
+  name       = "rds-${local.name}-subnet-group"
   subnet_ids = aws_subnet.db[*].id
   tags       = { Name = "${local.name}-subnet-group" }
 }
