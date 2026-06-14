@@ -53,6 +53,7 @@ SQL
 
 # --- Start the app with pm2 ---
 npm install
+npm install mysql2
 pm2 start index.js --name app-tier
 env PATH=$PATH:/usr/local/bin pm2 startup systemd -u root --hp /root
 pm2 save
