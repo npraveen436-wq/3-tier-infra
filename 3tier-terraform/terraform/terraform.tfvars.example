@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and adjust, OR set as TF_VAR_* env vars in CI.
+# Do NOT commit real secrets.
+
+region       = "ap-south-1"
+project_name = "3tier-project"
+domain_name  = "pravincloud.click"
+subdomain    = "boom"
+
+db_username = "admin"
+db_name     = "webappdb"
+# db_password is provided via the TF_VAR_db_password env var / GitHub secret.
